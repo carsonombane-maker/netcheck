@@ -7,8 +7,8 @@ A small command-line tool that shows whether a connection problem is DNS or TCP,
 Needs Python 3 and no extra packages.
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/carsonombane-maker/netcheck.git
+cd netcheck
 ```
 
 ## Run
